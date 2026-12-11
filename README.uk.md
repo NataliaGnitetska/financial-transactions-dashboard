@@ -1,4 +1,4 @@
-[Українська](README.uk.md) | [English](README.md) | 
+[Українська](README.uk.md) | [English](README.md) 
 
 # Financial Transactions Dashboard
 
